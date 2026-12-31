@@ -2,6 +2,12 @@
 
 A collaborative real-time markdown editor that allows multiple users to edit documents simultaneously. Built with modern web technologies and containerized for easy deployment.
 
+<p align="center">
+  <img src="docs/preview.png" width="100%" alt="Markdown editor beside its rendered preview">
+</p>
+
+**Editor and preview.** The local frontend renders a sample Markdown document alongside the editor. This example runs without a collaboration server.
+
 ## 🌟 Features
 
 - Real-time collaborative editing
