@@ -3,10 +3,18 @@
 A collaborative real-time markdown editor that allows multiple users to edit documents simultaneously. Built with modern web technologies and containerized for easy deployment.
 
 <p align="center">
-  <img src="docs/preview.png" width="100%" alt="Markdown editor beside its rendered preview">
+  <img src="docs/editor.webp" width="100%" alt="Monaco Markdown editor beside its live rendered preview">
 </p>
 
-**Editor and preview.** The local frontend renders a sample Markdown document alongside the editor. This example runs without a collaboration server.
+**Editor & live preview.** Real-time Monaco Markdown editor (`vs-dark`) paired with live rendered output on the right.
+
+### Real-time collaboration
+
+<p align="center">
+  <img src="docs/collab-sync.gif" width="100%" alt="Two browser sessions synchronized in real time over Socket.IO">
+</p>
+
+*Two browser sessions connected to the same document room: edits typed in Client A broadcast live to Client B over Socket.IO.*
 
 ## 🌟 Features
 
